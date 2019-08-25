@@ -15,7 +15,7 @@ I have customized branches of Loop app right now that are based on Loop's curren
 Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.
 
 JoJo
-Download Jojo branch
+[Download JOJO branch](https://github.com/Kdisimone/Loop/archive/jojo.zip)
 
 Overrides: Oh boy...this is a big one. Overrides in the place of the old "workout mode" are in this branch. This is the updated version from what used to be in Holly branch. As this is still in testing mode...please, as before...watch behaviors of Loop carefully as you use an override. Please report any odd behaviors, if you see them. Overrides are in 10% increments. Overrides require an emoji "symbol" and name before you will be allowed to save them. Override presets are made in your Loop settings, in the last row just below where you enter your Insulin Sensitivities. Overrides will also be actionable from the Apple Watch. [Thanks Michael for this work...his introductory video to overrides is here. ]
 
